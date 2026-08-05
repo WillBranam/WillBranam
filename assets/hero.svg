@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+  <title>William Branam — Software Engineer, AI and ML</title>
+  <desc>A signal path connects data, models, verification, and production.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081226"/><stop offset="0.55" stop-color="#101C3A"/><stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38BDF8"/><stop offset="0.52" stop-color="#818CF8"/><stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#93C5FD" stroke-opacity=".08"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M50 47h1100" stroke="url(#signal)" stroke-width="2" opacity=".85"/>
+  <text x="56" y="126" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui" font-size="54" font-weight="750" letter-spacing="-2">William Branam</text>
+  <text x="58" y="174" fill="#BAE6FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" letter-spacing="2">SOFTWARE ENGINEER · AI / ML · FULL-STACK</text>
+  <text x="58" y="218" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui" font-size="18">Building trustworthy AI systems—from raw data to production software.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">
+    <path d="M69 287H1085" stroke="#334155" stroke-width="2"/>
+    <path d="M69 287H1085" stroke="url(#signal)" stroke-width="3" stroke-dasharray="8 10" filter="url(#glow)"/>
+    <g transform="translate(58 264)"><rect width="146" height="46" rx="12" fill="#0F172A" stroke="#38BDF8"/><circle cx="22" cy="23" r="5" fill="#38BDF8"/><text x="38" y="28" fill="#E0F2FE">01 · DATA</text></g>
+    <g transform="translate(330 264)"><rect width="164" height="46" rx="12" fill="#0F172A" stroke="#818CF8"/><circle cx="22" cy="23" r="5" fill="#818CF8"/><text x="38" y="28" fill="#E0E7FF">02 · MODEL</text></g>
+    <g transform="translate(620 264)"><rect width="174" height="46" rx="12" fill="#0F172A" stroke="#A5B4FC"/><circle cx="22" cy="23" r="5" fill="#A5B4FC"/><text x="38" y="28" fill="#EEF2FF">03 · VERIFY</text></g>
+    <g transform="translate(920 264)"><rect width="178" height="46" rx="12" fill="#0F172A" stroke="#F59E0B"/><circle cx="22" cy="23" r="5" fill="#F59E0B"/><text x="38" y="28" fill="#FEF3C7">04 · SHIP</text></g>
+  </g>
+</svg>
